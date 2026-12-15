@@ -126,7 +126,7 @@ export default function Header() {
             <span>{actionButton.label}</span>
           </Link>
 
-          {/* Mobile Menu Button */}
+          {/* Mobile Menu Btn */}
           <button
             type="button"
             aria-label={isMenuOpen ? "Close menu" : "Open menu"}
@@ -229,7 +229,7 @@ export default function Header() {
           <Link
             href={actionButton.href}
             onClick={(event) => handleNavigationClick(event, actionButton.href)}
-            className="mx-auto mt-5 flex h-[58px] w-[75%] items-center justify-center gap-2 rounded-[6px] bg-[#f57c16] px-4 text-[14px] font-semibold text-white transition-all duration-300 hover:bg-[#C62027] sm:text-[15px]"
+            className="mx-auto mt-5 flex h-[58px] w-[75%] items-center justify-center gap-2 rounded-[6px] bg-[#008DD2] px-4 text-[14px] font-semibold text-white transition-all duration-300 hover:bg-[#C62027] sm:text-[15px]"
           >
             <GalleryIcon className="shrink-0 text-white" />
             <span>{actionButton.label}</span>
