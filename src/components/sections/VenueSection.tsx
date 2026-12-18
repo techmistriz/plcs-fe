@@ -66,7 +66,7 @@ export default function VenueSection() {
               Been there?
             </p>
 
-            <h2 className="max-w-[500px] text-[30px] font-bold leading-[1.2] tracking-tighter text-[#58709b] sm:text-[36px] md:text-[40px] lg:text-[45px] font-poppins">
+            <h2 className="max-w-[500px] text-[30px] font-bold leading-[1.2] tracking-tighter text-[#008DD2] sm:text-[36px] md:text-[40px] lg:text-[45px] font-poppins">
               Directions to the Venue
             </h2>
 

@@ -3,6 +3,7 @@ import Image from "next/image";
 import { GalleryIcon } from "@/src/components/icons/GalleryIcon";
 import { EVENT_CONFIG } from "@/src/config/event";
 import Link from "next/link";
+import { DotsRow } from "../ui/DotsRow";
 
 const ABOUT_IMAGE = "/Concept-3.jpg";
 
@@ -84,6 +85,11 @@ export default function AboutSummit() {
               </div>
             </div>
           </div>
+        </div>
+        {/* Dots */}
+        <div className="dots-group mt-4 hidden translate-x-[20px] !text-gray-700 sm:translate-x-[30px] md:block md:translate-x-[875px]">
+          <DotsRow className="mt-4 max-md:mt-3 max-sm:mt-6" />
+          <DotsRow className="mt-3 max-sm:mt-2" />
         </div>
       </div>
     </section>

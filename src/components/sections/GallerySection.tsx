@@ -34,7 +34,7 @@ export default function GallerySection({ eventId }: GallerySectionProps) {
             Visual Delight
           </p>
 
-          <h2 className="font-poppins text-[30px] font-bold leading-tight text-[#58709b] sm:text-[32px] md:text-[45px]">
+          <h2 className="font-poppins text-[30px] font-bold leading-tight text-[#008DD2] sm:text-[32px] md:text-[45px]">
             Quick Glimpse @ PLCS 2026
           </h2>
 
