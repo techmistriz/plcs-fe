@@ -42,7 +42,7 @@ export default function ShowCaseForm() {
     setStatusMessage("");
 
     try {
-      const captcha = await executeRecaptcha("showcase");
+      const captcha = await executeRecaptcha("submit");
 
       const response = await submitShowcaseForm({
         event_type_id: SHOWCASE_EVENT_TYPE_ID,

@@ -41,7 +41,7 @@ export default function SubscribeSection() {
     setStatusMessage("");
 
     try {
-      const captcha = await executeRecaptcha("get_involved");
+      const captcha = await executeRecaptcha("submit");
 
       const response = await submitShowcaseForm({
         event_type_id: SHOWCASE_EVENT_TYPE_ID,
@@ -105,7 +105,7 @@ export default function SubscribeSection() {
       <div className="absolute bottom-0 left-0 right-0 z-[1] h-[75px] bg-gradient-to-b from-transparent to-white" />
 
       <div className="relative z-[2] mx-auto w-full max-w-[1170px] text-center">
-        <p className="mb-[6px] font-poppins text-[22px] font-semibold leading-[1.25] text-[#F57C16] max-md:text-[19px]">
+        <p className="mb-[6px] font-poppins text-[22px] font-semibold leading-[1.25] text-[#c9060a] max-md:text-[19px]">
           Get Involved
         </p>
 

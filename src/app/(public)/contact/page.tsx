@@ -63,7 +63,7 @@ export default function ContactUs() {
         throw new Error("reCAPTCHA is not ready. Please try again.");
       }
 
-      const captcha = await executeRecaptcha("contact_us");
+      const captcha = await executeRecaptcha("submit");
 
       await submitContactUs({
         event_type_id: String(APP_EVENT_TYPE),
