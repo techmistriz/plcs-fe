@@ -67,7 +67,7 @@ export default function PastEditionsBanner() {
               Pharma Legal & Compliance Summit
             </p>
 
-            <h2 className="mx-auto  font-poppins text-[22px] sm:text[30px] font-bold sm:leading-[53.1px] tracking-[-1px] text-[#566a8f]">
+            <h2 className="mx-auto  font-poppins text-[22px] sm:text[30px] font-bold sm:leading-[53.1px] tracking-[-1px] text-[#008DD2]">
               Here&apos;s a quick look at our previous editions.
             </h2>
           </div>
