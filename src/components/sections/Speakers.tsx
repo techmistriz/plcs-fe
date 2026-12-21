@@ -72,7 +72,7 @@ export default function Speakers() {
             Confirmed Speakers
           </p>
 
-          <h2 className="text-[34px] font-extrabold leading-[1.15] text-[#00609C] sm:text-[40px] lg:text-[45px] font-poppins">
+          <h2 className="text-[34px] font-extrabold leading-[1.15] text-[#008DD2] sm:text-[40px] lg:text-[45px] font-poppins">
             Meet Our Mighty Speakers
           </h2>
 
@@ -118,7 +118,7 @@ export default function Speakers() {
                         </div>
                       </div>
 
-                      <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#C62027]">
+                      <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#008DD2]">
                         {speaker.name}
                       </h3>
 
@@ -163,7 +163,7 @@ export default function Speakers() {
                         </div>
                       </div>
 
-                      <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#C62027]">
+                      <h3 className="mt-5 font-poppins text-[20px] font-semibold leading-[1.2] text-[#008DD2]">
                         {speaker.name}
                       </h3>
 

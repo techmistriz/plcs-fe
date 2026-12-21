@@ -135,7 +135,7 @@ export default function ContactUs() {
                 # Have Questions?
               </p>
 
-              <h2 className="text-[48px] font-bold leading-[1.15] text-[#536b98] sm:text-[56px] max-sm:text-[38px]">
+              <h2 className="text-[48px] font-bold leading-[1.15] text-[#008DD2] sm:text-[56px] max-sm:text-[38px]">
                 Drop us a Line
               </h2>
             </div>
@@ -222,7 +222,7 @@ export default function ContactUs() {
             </div>
 
             {/* Right side Dark Contact Info Card */}
-            <div className="flex w-full flex-col justify-evenly rounded-sm bg-[#4a5f87] px-4 py-4 text-white shadow-[0_5px_25px_rgba(0,0,0,0.05)] sm:px-2 lg:min-h-[600px] lg:w-[28%]">
+            <div className="flex w-full flex-col justify-evenly rounded-sm bg-[#008DD2] px-4 py-4 text-white shadow-[0_5px_25px_rgba(0,0,0,0.05)] sm:px-2 lg:min-h-[600px] lg:w-[28%]">
               {/* Contact 1 */}
               <div className="flex flex-col items-center text-center">
                 <div className="mb-2 text-white/90">

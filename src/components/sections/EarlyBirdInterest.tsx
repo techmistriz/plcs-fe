@@ -136,7 +136,7 @@ export default function EarlyBirdInterest() {
       />
 
       <div className="relative rounded-[20px] bg-white px-6 py-7 shadow-[0_20px_50px_-20px_rgba(15,23,42,0.25)] sm:px-8">
-        <h3 className="mb-5 text-center text-[28px] font-extrabold leading-tight tracking-[-0.5px] text-[#0f172a] sm:text-[32px]">
+        <h3 className="mb-5 text-center text-[28px] font-extrabold leading-tight tracking-[-0.5px] text-[#008DD2] sm:text-[32px]">
           I&apos;m Interested!
         </h3>
 

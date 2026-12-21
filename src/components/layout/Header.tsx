@@ -107,7 +107,7 @@ export default function Header() {
                   <Link
                     href={item.href}
                     onClick={(event) => handleNavigationClick(event, item.href)}
-                    className="whitespace-nowrap text-[14px] font-medium text-[#333333] transition-colors hover:text-[#ef7614] xl:text-[16px]"
+                    className="whitespace-nowrap text-[14px] font-medium text-[#333333] transition-colors hover:text-[#008DD2] xl:text-[16px]"
                   >
                     {item.label}
                   </Link>
