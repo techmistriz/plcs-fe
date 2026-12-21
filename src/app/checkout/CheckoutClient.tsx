@@ -12,6 +12,7 @@ import {
 } from "@/src/services/order.service";
 import type { RegisterOrderPayload } from "@/src/types/order";
 import { loadRazorpay } from "@/src/utils/loadRazorpay";
+import { ORDER_SUCCESS_STORAGE_KEY } from "@/src/config/event";
 
 import { AssistanceSection } from "./components/AssistanceSection";
 import { BillingDetails } from "./components/BillingDetails";
@@ -83,7 +84,7 @@ export default function CheckoutClient() {
           amount: order.amount,
           currency: order.currency,
           order_id: order.razorpay_order_id,
-          name: "Banking & Finance Legal Summit",
+          name: "Pharma Legal & Compliance Summit",
           description: order.order_number,
 
           prefill: {
@@ -123,7 +124,7 @@ export default function CheckoutClient() {
               };
 
               sessionStorage.setItem(
-                "bfls-order-success",
+                ORDER_SUCCESS_STORAGE_KEY,
                 JSON.stringify(thankYouData),
               );
 
@@ -253,8 +254,11 @@ export default function CheckoutClient() {
                         <button
                           type="button"
                           onClick={async () => {
-                            setRemovedItemName(item.plan_name);
-                            await removeItem(item.plan_id);
+                            const removed = await removeItem(item.plan_id);
+
+                            if (removed) {
+                              setRemovedItemName(item.plan_name);
+                            }
                           }}
                           disabled={updating}
                           aria-label={`Remove ${item.plan_name}`}

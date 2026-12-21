@@ -17,7 +17,7 @@ export default function GallerySection({ eventId }: GallerySectionProps) {
 
   const galleryImages = gallery.map((item) => ({
     src: getGalleryImageUrl(item.image),
-    alt: `BFLS Gallery ${item.ordering}`,
+    alt: `PLCS Gallery ${item.ordering}`,
   }));
 
   const { selectedIndex, open, close, next, previous } = useLightbox(
@@ -61,11 +61,11 @@ export default function GallerySection({ eventId }: GallerySectionProps) {
                     open(gallery.findIndex((item) => item.id === image.id))
                   }
                   className="group relative aspect-[1.55/1] w-full overflow-hidden bg-gray-100 focus:outline-none focus:ring-2 focus:ring-[#C62027] focus:ring-offset-2"
-                  aria-label={`Open BFLS gallery image ${image.ordering}`}
+                  aria-label={`Open PLCS gallery image ${image.ordering}`}
                 >
                   <Image
                     src={getGalleryImageUrl(image.image)}
-                    alt={`BFLS Gallery ${image.ordering}`}
+                    alt={`PLCS Gallery ${image.ordering}`}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, 33vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"

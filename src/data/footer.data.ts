@@ -71,13 +71,6 @@ export const summitShowcase: SummitShowcase[] = [
     linkLabel: "www.maels.in",
     linkHref: "https://www.maels.in/",
   },
-  {
-    title: "The 13th Annual Pharma Legal & Compliance Summit 2027",
-    description: "Pharma / Healthcare / Medical Devices & More",
-    location: "",
-    linkLabel: "www.plcs.co.in",
-    linkHref: "https://www.plcs.co.in/",
-  },
 ];
 
 export const exploreLinks: ExploreLink[] = [

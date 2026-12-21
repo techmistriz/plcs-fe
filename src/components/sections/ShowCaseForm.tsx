@@ -11,7 +11,7 @@ import { FORM_TYPES } from "@/src/config/showcase.config";
 import { isAxiosError } from "axios";
 
 // The showcase API stores every site form in one table, keyed by form_type.
-// BFLS is event type 3 there (per the backend team).
+// This site's event type comes from APP_EVENT_TYPE (PLCS is 2).
 const SHOWCASE_EVENT_TYPE_ID = APP_EVENT_TYPE;
 const FORM_TYPE = FORM_TYPES.SHOWCASE;
 
