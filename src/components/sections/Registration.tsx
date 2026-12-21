@@ -25,7 +25,7 @@ const formatPrice = (price: string) => {
 
 export default function Registration() {
   const { plans, loading, error } = useRegistrationPlans();
-  console.log(plans);
+  // console.log(plans);
   const { events } = useEvents();
   const router = useRouter();
 

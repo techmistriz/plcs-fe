@@ -173,8 +173,8 @@ export function BillingDetails({
   }, [selectedState]);
 
   const submitForm = async (data: CheckoutFormData & BillingFormData) => {
-    console.log("[Checkout] Form submitted:", data);
-    console.log("[Checkout] Attendees:", data.attendees);
+    // console.log("[Checkout] Form submitted:", data);
+    // console.log("[Checkout] Attendees:", data.attendees);
 
     const payload: RegisterOrderPayload = {
       full_name: data.fullName.trim(),
@@ -198,11 +198,11 @@ export function BillingDetails({
       })),
     };
 
-    console.log("[Checkout] Register order payload:", payload);
+    // console.log("[Checkout] Register order payload:", payload);
 
     try {
       await onSubmit(payload);
-      console.log("[Checkout] Order submission completed.");
+      // console.log("[Checkout] Order submission completed.");
     } catch (error) {
       console.error("[Checkout] Order submission failed:", error);
       throw error;

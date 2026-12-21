@@ -34,8 +34,6 @@ export default function GalleryBanner() {
       alt: `BFLS Gallery ${index + 1}`,
     }));
 
-  // console.log("galleryImages", galleryImages);
-
   const openPopup = (index: number) => {
     setSelectedImage(index);
   };
