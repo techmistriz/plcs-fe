@@ -14,10 +14,12 @@ interface GalleryImage {
 }
 
 export default function GalleryBanner() {
-  const { events } = useEvents();
+  const { events, loading: eventsLoading } = useEvents();
   const eventId = events[0]?.id;
 
-  const { gallery, loading } = useGallery(eventId);
+  const { gallery, loading: galleryLoading } = useGallery(eventId);
+  // With no event there is no gallery to wait for.
+  const loading = eventsLoading || (Boolean(eventId) && galleryLoading);
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
 
   const galleryImages: GalleryImage[] = [...gallery]
@@ -31,7 +33,7 @@ export default function GalleryBanner() {
     })
     .map((image, index) => ({
       src: image,
-      alt: `BFLS Gallery ${index + 1}`,
+      alt: `PLCS Gallery ${index + 1}`,
     }));
 
   const openPopup = (index: number) => {

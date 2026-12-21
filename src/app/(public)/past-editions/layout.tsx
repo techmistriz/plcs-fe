@@ -1,0 +1,11 @@
+import type { Metadata } from "next";
+
+// The page is a client component, so its metadata lives here.
+export const metadata: Metadata = {
+  title: "Past Editions",
+  alternates: { canonical: "/past-editions" },
+};
+
+export default function Layout({ children }: { children: React.ReactNode }) {
+  return children;
+}

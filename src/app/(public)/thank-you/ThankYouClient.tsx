@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
+import { ORDER_SUCCESS_STORAGE_KEY } from "@/src/config/event";
+
 interface ThankYouData {
   order: {
     orderNumber: string;
@@ -30,7 +32,7 @@ export default function ThankYouClient() {
       return null;
     }
 
-    const storedData = sessionStorage.getItem("bfls-order-success");
+    const storedData = sessionStorage.getItem(ORDER_SUCCESS_STORAGE_KEY);
 
     if (!storedData) {
       return null;

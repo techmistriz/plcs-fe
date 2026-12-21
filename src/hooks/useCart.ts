@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import axios from "axios";
+import { toast } from "react-hot-toast";
 
 import type { CartData } from "@/src/types/cart";
 import {
@@ -13,6 +14,8 @@ import {
   updateCart,
 } from "../services/cart.service";
 
+// `error` is only for a cart that fails to load; the checkout page shows it in
+// place of the cart. Failed edits show a toast so the page stays usable.
 export const useCart = () => {
   const [cart, setCart] = useState<CartData | null>(null);
   const [loading, setLoading] = useState(true);
@@ -28,11 +31,13 @@ export const useCart = () => {
       if (response.status) {
         setCart(response.data ?? null);
       } else {
-        setError(response.message);
+        toast.error(
+          response.message || "Something went wrong. Please try again.",
+        );
       }
     } catch (error) {
       console.error("Failed to refresh cart:", error);
-      setError("Failed to refresh cart.");
+      toast.error("Failed to refresh cart.");
     }
   }, []);
 
@@ -46,12 +51,13 @@ export const useCart = () => {
 
       try {
         setUpdating(true);
-        setError("");
 
         const response = await updateCart(planId, nextQuantity);
 
         if (!response.status) {
-          setError(response.message);
+          toast.error(
+            response.message || "Something went wrong. Please try again.",
+          );
           return;
         }
 
@@ -60,7 +66,7 @@ export const useCart = () => {
         }
       } catch (error) {
         console.error("Failed to update cart:", error);
-        setError("Failed to update cart.");
+        toast.error("Failed to update cart.");
       } finally {
         setUpdating(false);
       }
@@ -72,19 +78,22 @@ export const useCart = () => {
     async (planId: number) => {
       try {
         setUpdating(true);
-        setError("");
 
         const response = await removeItem(planId);
 
         if (!response.status) {
-          setError(response.message);
-          return;
+          toast.error(
+            response.message || "Something went wrong. Please try again.",
+          );
+          return false;
         }
 
         await refreshCart();
+        return true;
       } catch (error) {
         console.error("Failed to remove cart item:", error);
-        setError("Failed to remove cart item.");
+        toast.error("Failed to remove cart item.");
+        return false;
       } finally {
         setUpdating(false);
       }
@@ -95,12 +104,13 @@ export const useCart = () => {
   const handleUndoRemoveItem = useCallback(async () => {
     try {
       setUpdating(true);
-      setError("");
 
       const response = await undoRemoveItem();
 
       if (!response.status) {
-        setError(response.message);
+        toast.error(
+          response.message || "Something went wrong. Please try again.",
+        );
         return false;
       }
 
@@ -108,7 +118,7 @@ export const useCart = () => {
       return true;
     } catch (error) {
       console.error("Failed to undo removed item:", error);
-      setError("Failed to restore removed item.");
+      toast.error("Failed to restore removed item.");
       return false;
     } finally {
       setUpdating(false);

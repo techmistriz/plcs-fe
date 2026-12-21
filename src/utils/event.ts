@@ -8,7 +8,7 @@ export const getEventLocation = (event: Event): string => {
 };
 
 export const getEventTitle = (event: Event): string => {
-  return event.title || "Banking & Finance Legal Summit";
+  return event.title || "Pharma Legal & Compliance Summit";
 };
 
 export const getEventDate = (event: Event): string => {

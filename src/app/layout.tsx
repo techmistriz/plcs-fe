@@ -7,20 +7,21 @@ import RecaptchaProvider from "@/src/components/providers/RecaptchaProvider";
 import SiteLoader from "../components/layout/SiteLoader";
 import { Toaster } from "react-hot-toast";
 import type { Metadata } from "next";
+import { SITE_URL } from "@/src/config/site.config";
 
-const siteUrl = "https://www.plcs.co.in";
+const siteUrl = SITE_URL;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
-  title: "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",
+  title: {
+    default:
+      "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",
+    template: "%s | PLCS 2026",
+  },
 
   description:
     "Pharma Legal & Compliance Summit (PLCS) brings together pharmaceutical industry leaders, legal experts and compliance professionals.",
-
-  alternates: {
-    canonical: siteUrl,
-  },
 
   openGraph: {
     title: "The Lex Witness 12th Annual Pharma Legal & Compliance Summit 2026",

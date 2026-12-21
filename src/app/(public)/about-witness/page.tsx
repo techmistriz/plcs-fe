@@ -1,5 +1,11 @@
+import type { Metadata } from "next";
 import { PageBanner } from "@/src/components/layout/PageBanner";
 import SubscribeSection from "@/src/components/sections/SubscribeSection";
+
+export const metadata: Metadata = {
+  title: "About Lex Witness",
+  alternates: { canonical: "/about-witness" },
+};
 
 export default function AboutWitnessPage() {
   return (
