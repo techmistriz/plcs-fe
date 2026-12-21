@@ -59,7 +59,7 @@ export default function ContactCTA() {
         }}
       />
 
-      {/* Overlay (same as original: #00609CED + multiply) */}
+      {/* Overlay (same as original: #008DD2ED + multiply) */}
       <div className="absolute inset-0 bg-[#D90A2C78] mix-blend-multiply" />
 
       <div className="relative z-10 flex min-h-[440px] items-center justify-center px-5 py-[100px]">

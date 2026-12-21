@@ -289,7 +289,7 @@ export default function SpeakersLounge() {
 
         {/* Interest form */}
         <div className="rounded-[22px] bg-white px-6 py-8 shadow-[0_20px_50px_-25px_rgba(30,45,80,0.25)] sm:px-9 lg:py-9">
-          <h3 className="text-[30px] font-extrabold leading-tight text-[#566e99] sm:text-[34px] font-poppins">
+          <h3 className="text-[30px] font-extrabold leading-tight text-[#008DD2] sm:text-[34px] font-poppins">
             I&apos;m Interested!
           </h3>
           <div className="mt-[10px] h-[3px] w-[64px] bg-[#C62027]" />

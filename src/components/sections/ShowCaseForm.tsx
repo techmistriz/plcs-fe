@@ -128,7 +128,7 @@ export default function ShowCaseForm() {
 
         {/* Interest form */}
         <div className="rounded-[18px] bg-white px-6 py-8 shadow-[0_25px_60px_-20px_rgba(0,0,0,0.5)] sm:px-10 sm:py-10">
-          <h3 className="text-[32px] font-extrabold leading-tight text-[#14245c] sm:text-[38px] font-poppins">
+          <h3 className="text-[32px] font-extrabold leading-tight text-[#008DD2] sm:text-[38px] font-poppins">
             I&rsquo;m Interested!
           </h3>
           <div className="mt-[10px] h-[3px] w-[60px] bg-[#C62027]" />

@@ -76,7 +76,7 @@ export default function Sponsors() {
             Welcome Aboard
           </p>
 
-          <h2 className="font-poppins text-[30px] font-bold leading-[1.15] text-[#00609C] sm:text-[45px]">
+          <h2 className="font-poppins text-[30px] font-bold leading-[1.15] text-[#008DD2] sm:text-[45px]">
             Sponsors &amp; Partners
           </h2>
 
