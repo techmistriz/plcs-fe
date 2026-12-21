@@ -5,21 +5,15 @@ import { getSponsors } from "../services/homePage";
 
 export interface Sponsor {
   id: number;
-  event_id: number;
-  sponsor_id: number;
-  ordering: number;
-  status: number;
-  sponsor: {
-    id: number;
-    title: string;
-    sponsor_type: string;
-    website_url: string;
-    image: string | null;
-  };
+  title: string;
+  sponsor_type: string;
+  website_url: string;
+  image: string | null;
 }
 
 export function useSponsors() {
   const [sponsors, setSponsors] = useState<Sponsor[]>([]);
+  const [sponsorOffsetLimit, setSponsorOffsetLimit] = useState(0);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
@@ -30,12 +24,11 @@ export function useSponsors() {
 
         const response = await getSponsors();
 
-        const eventSponsors = response?.data?.events?.[0]?.sponsors ?? [];
+        const mergedSponsors = response?.data?.margedSponsors;
 
-        setSponsors(
-          [...eventSponsors].sort(
-            (a: Sponsor, b: Sponsor) => a.ordering - b.ordering,
-          ),
+        setSponsors(mergedSponsors?.sponsors ?? []);
+        setSponsorOffsetLimit(
+          Math.max(0, mergedSponsors?.sponsor_offset_limit ?? 0),
         );
       } catch (err) {
         console.error("Failed to fetch sponsors:", err);
@@ -50,6 +43,7 @@ export function useSponsors() {
 
   return {
     sponsors,
+    sponsorOffsetLimit,
     loading,
     error,
   };
