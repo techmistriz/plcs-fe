@@ -7,6 +7,7 @@ import { Lightbox } from "@/src/components/ui/Lightbox";
 import { useHomeGallery } from "@/src/hooks/useHomeGallery";
 import { useLightbox } from "@/src/hooks/useLightbox";
 import { getGalleryImageUrl } from "@/src/utils/image";
+import Link from "next/link";
 
 interface GallerySectionProps {
   eventId?: number;
@@ -97,13 +98,13 @@ export default function GallerySection({ eventId }: GallerySectionProps) {
         </div>
 
         <div className="mt-8 flex justify-center sm:mt-10">
-          <a
+          <Link
             href="/gallery"
             className="group mt-15 inline-flex h-[64px] items-center justify-center gap-2 rounded-[6px] border-2 border-[#C62027] bg-[#C62027] px-[27px] font-archivo text-[14px] font-medium uppercase text-white transition-all duration-300 hover:border-[#C62027] hover:bg-white hover:text-[#C62027] hover:shadow-lg max-md:mt-6 max-md:h-[58px] max-md:px-6 max-md:text-[14px] max-sm:mt-6 max-sm:h-[48px] max-sm:w-auto max-sm:px-6 max-sm:text-[13px]"
           >
             <GalleryIcon className="shrink-0 text-white transition-colors duration-300 group-hover:text-[#C62027]" />
             <span>View More</span>
-          </a>
+          </Link>
         </div>
       </section>
 
